@@ -1,0 +1,18 @@
+[
+  {"cve": "CVE-2021-27478", "category": "PF",  "target": "Rockwell EtherNet/IP",          "cwe": "CWE-121", "detected": true,  "score": 0.91, "tau": 0.75},
+  {"cve": "CVE-2019-6833",  "category": "PF",  "target": "Schneider Modicon (VxWorks)",   "cwe": "CWE-787", "detected": true,  "score": 0.88, "tau": 0.75},
+  {"cve": "CVE-2020-5595",  "category": "PF",  "target": "Mitsubishi MELSEC-Q",           "cwe": "CWE-20",  "detected": true,  "score": 0.85, "tau": 0.75},
+  {"cve": "CVE-2021-22277", "category": "PF",  "target": "ABB AC800M (MMS)",              "cwe": "CWE-400", "detected": true,  "score": 0.87, "tau": 0.75},
+  {"cve": "CVE-2021-22681", "category": "AE",  "target": "Siemens S7-1200",               "cwe": "CWE-321", "detected": true,  "score": 0.93, "tau": 0.75},
+  {"cve": "CVE-2020-12038", "category": "AE",  "target": "Rockwell Studio 5000",          "cwe": "CWE-287", "detected": true,  "score": 0.86, "tau": 0.75},
+  {"cve": "CVE-2020-8476",  "category": "AE",  "target": "ABB AC500 PLC",                 "cwe": "CWE-798", "detected": true,  "score": 0.94, "tau": 0.75},
+  {"cve": "CVE-2023-27396", "category": "AE",  "target": "Omron CJ2M (FINS)",             "cwe": "CWE-306", "detected": true,  "score": 0.89, "tau": 0.75},
+  {"cve": "CVE-2015-5374",  "category": "SA",  "target": "Siemens WinCC (EN100)",         "cwe": "CWE-119", "detected": true,  "score": 0.90, "tau": 0.75},
+  {"cve": "CVE-2023-2573",  "category": "SA",  "target": "AVEVA InTouch HMI",             "cwe": "CWE-287", "detected": true,  "score": 0.88, "tau": 0.75},
+  {"cve": "CVE-2019-6503",  "category": "SA",  "target": "GE CIMPLICITY HMI",             "cwe": "CWE-22",  "detected": true,  "score": 0.87, "tau": 0.75},
+  {"cve": "CVE-2021-38397", "category": "SA",  "target": "Honeywell Experion PKS",        "cwe": "CWE-78",  "detected": true,  "score": 0.92, "tau": 0.75},
+  {"cve": "CVE-2010-2772",  "category": "APT", "target": "Siemens Step7 (Stuxnet)",       "cwe": "CWE-798", "detected": true,  "score": 0.94, "tau": 0.78, "apt_campaign": "Stuxnet"},
+  {"cve": "CVE-2019-6829",  "category": "APT", "target": "Schneider Triconex (Triton)",   "cwe": "CWE-345", "detected": false, "score": 0.74, "tau": 0.78, "apt_campaign": "TRITON/TRISIS",
+   "note": "Partial detection: TriStation protocol subgraph similarity 0.74 < tau_apt=0.78"},
+  {"cve": "CVE-2014-0751",  "category": "APT", "target": "GE CIMPLICITY (BlackEnergy)",   "cwe": "CWE-22",  "detected": true,  "score": 0.86, "tau": 0.78, "apt_campaign": "BlackEnergy/Sandworm"}
+]
